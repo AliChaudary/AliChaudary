@@ -1,16 +1,13 @@
-## Hi there 👋
+# Mohammad Ali
 
-<!--
-**AliChaudary/AliChaudary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | MERN | React Native
 
-Here are some ideas to get you started:
+Full-Stack Developer experienced in building **web and mobile applications** using **React, React Native, Node.js, Express, MongoDB, and REST APIs**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build **responsive interfaces, scalable backend integrations, admin dashboards, and cross-platform applications** with a focus on clean, maintainable code.
+
+Currently expanding my expertise in **backend engineering, system design, cloud, and AI**.
+
+**Tech:** React · React Native · Next.js · TypeScript · Node.js · Express · MongoDB · MySQL · Firebase · REST APIs · Socket.IO
+
+📧 **alichaudary2004@gmail.com**
