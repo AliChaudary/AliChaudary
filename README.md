@@ -10,4 +10,4 @@ Currently expanding my expertise in **backend engineering, system design, cloud,
 
 **Tech:** React · React Native · Next.js · TypeScript · Node.js · Express · MongoDB · MySQL · Firebase · REST APIs · Socket.IO
 
-📧 **alichaudary2004@gmail.com**
+📧 **devmuhammadali24@gmail.com**
